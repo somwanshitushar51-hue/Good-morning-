@@ -1,0 +1,223 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'a83a8783b76327fa618523d9e751d00a',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/a83a8783b76327fa618523d9e751d00a/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Morning Wishes</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5e0ff, #ffdde1);
+            color: #333;
+            margin: 0;
+        }
+        
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            width: 100%;
+            padding: 20px 15px;
+            box-sizing: border-box;
+            gap: 20px;
+        }
+
+        /* Ad Containers for Top and Bottom */
+        .ad-container {
+            width: 100%;
+            max-width: 450px;
+            /* No height or styles, it will expand when you add ad code */
+        }
+
+        /* Main Content Container */
+        .container {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            max-width: 450px;
+            width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            text-align: center;
+        }
+
+        #greetingMessage {
+            font-size: 2.2em;
+            font-weight: 700;
+            color: #c71585;
+            display: none;
+            margin-bottom: 20px;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-top: 15px;
+        }
+
+        .input-area {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        #nameInput {
+            width: 90%;
+            padding: 14px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 1em;
+            margin-bottom: 20px;
+        }
+
+        #nameInput:focus {
+            outline: none;
+            border-color: #c71585;
+        }
+        
+        .telegram-button {
+            width: 95%;
+            padding: 12px 20px;
+            background: linear-gradient(45deg, #6a82fb, #fc5c7d);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        #other-apps-share {
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: #555;
+            cursor: pointer;
+        }
+        
+        p {
+            margin-top: 20px;
+            font-size: 1em;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        
+        <!-- =========== TOP AD CONTAINER =========== -->
+        <div class="ad-container ad-top">
+            <!-- अपना ऊपर वाला विज्ञापन कोड यहाँ पेस्ट करें -->
+        </div>
+        <!-- ====================================== -->
+        
+        <div class="container">
+            <h1 id="greetingMessage"></h1>
+            <img src="yes.gif" alt="Good Morning Animation">
+            <p>Enter your name to send a morning wish!</p>
+
+            <div class="input-area">
+                <input type="text" id="nameInput" placeholder="Your name here...">
+                <button class="telegram-button" onclick="shareOnTelegram()">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="white"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 11.944-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zM18 7.4l-1.444 6.852-5.4-1.62-2.328 2.244-.4-3.672L18 7.4z"></path><path d="M18 7.4l-1.444 6.852-5.4-1.62-2.328 2.244-.4-3.672L18 7.4z" opacity=".5"></path><path d="M13.896 11.964l-3.36 3.228.4-3.672 2.96-2.928-3.264 3.06z"></path></svg>
+                    <span>Share on Telegram</span>
+                </button>
+                <a id="other-apps-share" onclick="shareGeneric()">or share on other apps</a>
+            </div>
+        </div>
+
+        <!-- =========== BOTTOM AD CONTAINER =========== -->
+        <div class="ad-container ad-bottom">
+            <!-- अपना नीचे वाला विज्ञापन कोड यहाँ पेस्ट करें -->
+        </div>
+        <!-- ========================================= -->
+    </div>
+
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('name');
+            if (senderName) {
+                const greetingElement = document.getElementById('greetingMessage');
+                const decodedName = decodeURIComponent(senderName);
+                greetingElement.textContent = `Good Morning from ${decodedName}!`;
+                greetingElement.style.display = 'block';
+            }
+        };
+
+        function generateShareData() {
+            const name = document.getElementById('nameInput').value;
+            if (name.trim() === "") {
+                alert("Please enter your name first.");
+                return null;
+            }
+            const encodedName = encodeURIComponent(name);
+            const baseURL = window.location.origin + window.location.pathname;
+            const shareUrl = `${baseURL}?name=${encodedName}`;
+            const shareText = `A good morning wish for you from ${name}! ✨`;
+            return { url: shareUrl, text: shareText };
+        }
+
+        function shareOnTelegram() {
+            const data = generateShareData();
+            if (!data) return;
+            const telegramLink = `https://t.me/share/url?url=${encodeURIComponent(data.url)}&text=${encodeURIComponent(data.text)}`;
+            window.open(telegramLink, '_blank');
+        }
+
+        async function shareGeneric() {
+            const data = generateShareData();
+            if (!data) return;
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'A Good Morning Wish',
+                        text: data.text,
+                        url: data.url,
+                    });
+                } catch (error) {
+                    console.error('Error sharing:', error);
+                }
+            } else {
+                alert("Sharing is not supported on your browser.");
+            }
+        }
+    </script>
+
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'a83a8783b76327fa618523d9e751d00a',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/a83a8783b76327fa618523d9e751d00a/invoke.js"></script>
